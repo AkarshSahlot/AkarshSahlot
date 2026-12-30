@@ -14,11 +14,13 @@ Backend & AI inference engineer. Python, TypeScript, Go, Rust.
 | [Doc-pulse](https://github.com/AkarshSahlot/Doc-pulse) | Doc-sync agent: finds docs affected by merged PRs and opens a PR with LLM-regenerated updates | Go, LLM |
 | RespGate (Redis-package-decoder, private) | Policy-driven Redis proxy that allows, denies, redacts or rate-limits commands | Go, Redis |
 | [collab-canvas](https://github.com/AkarshSahlot/collab-canvas) | Real-time collaboration tool in a Turborepo monorepo | Next.js, TypeScript |
-| [ScholarshipShift](https://github.com/AkarshSahlot/ScholarshipShift) | Q&A over scholarship and fellowship PDFs with page references | Python, Streamlit, ChromaDB, Gemini |
-| [Exness](https://github.com/AkarshSahlot/Exness) | CFD trading platform with leverage, TP/SL and real-time prices | TypeScript, Redis, TimescaleDB, WebSockets |
-| [Solana-indexer](https://github.com/AkarshSahlot/Solana-indexer) | Indexer for pump.fun tokens, trades and graduations | Rust, PostgreSQL, Redis |
-| [Autonomous-AI-Agent-Payments-on-Solana](https://github.com/AkarshSahlot/Autonomous-AI-Agent-Payments-on-Solana) | Streaming micropayments for AI agents over HTTP 402 | TypeScript, Solana |
+| [symbiosis-swapshop](https://github.com/AkarshSahlot/symbiosis-swapshop) | Web app for Symbiosis community members to list, browse and swap items | React, Vite, Firebase |
 | [applocker1](https://github.com/AkarshSahlot/applocker1) | Android app locker using foreground-app monitoring | Flutter |
+| [Exness](https://github.com/AkarshSahlot/Exness) | CFD trading platform with leverage, TP/SL and real-time prices | TypeScript, Redis, TimescaleDB, WebSockets |
+| [Autonomous-AI-Agent-Payments-on-Solana](https://github.com/AkarshSahlot/Autonomous-AI-Agent-Payments-on-Solana) | Streaming micropayments for AI agents over HTTP 402 | TypeScript, Solana |
+| [Los-Tecnicos](https://github.com/AkarshSahlot/Los-Tecnicos) (fork) | Decentralized energy grid on Stellar that tokenizes energy | TypeScript, Stellar |
+| [ScholarshipShift](https://github.com/AkarshSahlot/ScholarshipShift) | Q&A over scholarship and fellowship PDFs with page references | Python, Streamlit, ChromaDB, Gemini |
+| [Solana-indexer](https://github.com/AkarshSahlot/Solana-indexer) | Indexer for pump.fun tokens, trades and graduations | Rust, PostgreSQL, Redis |
 
 ## Contact
 [Email](mailto:akarsh.sehlot@gmail.com) · [LinkedIn](https://www.linkedin.com/in/akarshsahlot/) · [Twitter](https://x.com/AkarshSahlot) · [Portfolio](https://developers-portfolio-x3d6.vercel.app/)
