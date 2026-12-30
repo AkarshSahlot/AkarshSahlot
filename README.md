@@ -11,8 +11,11 @@ Backend & AI inference engineer. Python, TypeScript, Go, Rust.
 ## Selected projects
 | Project | What it is | Stack |
 |---|---|---|
-| [Exness](https://github.com/AkarshSahlot/Exness) | CFD trading platform with leverage, TP/SL and real-time prices | TypeScript, Redis, TimescaleDB, WebSockets |
+| [Doc-pulse](https://github.com/AkarshSahlot/Doc-pulse) | Doc-sync agent: finds docs affected by merged PRs and opens a PR with LLM-regenerated updates | Go, LLM |
+| RespGate (Redis-package-decoder, private) | Policy-driven Redis proxy that allows, denies, redacts or rate-limits commands | Go, Redis |
 | [collab-canvas](https://github.com/AkarshSahlot/collab-canvas) | Real-time collaboration tool in a Turborepo monorepo | Next.js, TypeScript |
+| [ScholarshipShift](https://github.com/AkarshSahlot/ScholarshipShift) | Q&A over scholarship and fellowship PDFs with page references | Python, Streamlit, ChromaDB, Gemini |
+| [Exness](https://github.com/AkarshSahlot/Exness) | CFD trading platform with leverage, TP/SL and real-time prices | TypeScript, Redis, TimescaleDB, WebSockets |
 | [Solana-indexer](https://github.com/AkarshSahlot/Solana-indexer) | Indexer for pump.fun tokens, trades and graduations | Rust, PostgreSQL, Redis |
 | [Autonomous-AI-Agent-Payments-on-Solana](https://github.com/AkarshSahlot/Autonomous-AI-Agent-Payments-on-Solana) | Streaming micropayments for AI agents over HTTP 402 | TypeScript, Solana |
 | [applocker1](https://github.com/AkarshSahlot/applocker1) | Android app locker using foreground-app monitoring | Flutter |
